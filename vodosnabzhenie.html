@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Монтаж водоснабжения частного дома под ключ в Москве и МО. Подключение к колодцу, насосы, разводка по дому.">
+    <title>Водоснабжение частного дома под ключ | AquaMSK</title>
+    <link rel="icon" type="image/png" href="aQUAMSC.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo"><img src="aQUAMSC.png" alt="AquaMSK" class="logo-img"><span class="logo-text">AquaMSK</span></a>
+                <nav class="nav" id="nav">
+                    <a href="index.html" class="nav-link">Главная</a>
+                    <a href="index.html#services" class="nav-link">Услуги</a>
+                    <a href="index.html#works" class="nav-link">Наши работы</a>
+                    <a href="index.html#contacts" class="nav-link">Контакты</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="tel:+79687971707" class="phone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07"/></svg><span>+7 (968) 797-17-07</span></a>
+                    <button class="btn btn-header" onclick="openModal()">Заказать звонок</button>
+                </div>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Меню"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <div class="breadcrumbs">
+                <a href="index.html">Главная</a><span>/</span><a href="index.html#services">Услуги</a><span>/</span><span class="current">Водоснабжение</span>
+            </div>
+            <h1 class="page-title">Водоснабжение частного дома</h1>
+            <p class="page-description">Монтаж системы водоснабжения от колодца до крана. Насосы, гидроаккумуляторы, разводка по дому.</p>
+        </div>
+    </section>
+
+    <section class="service-content">
+        <div class="container">
+            <div class="service-grid">
+                <div class="service-main">
+                    <h2>Водоснабжение дома под ключ</h2>
+                    <p>Организуем полноценное водоснабжение вашего дома от колодца или скважины. Устанавливаем насосное оборудование, автоматику, гидроаккумуляторы и делаем разводку по всему дому.</p>
+
+                    <h2>Что входит в услугу</h2>
+                    <ul>
+                        <li>Подбор насосного оборудования под ваш источник</li>
+                        <li>Монтаж погружного или поверхностного насоса</li>
+                        <li>Установка гидроаккумулятора</li>
+                        <li>Монтаж автоматики и реле давления</li>
+                        <li>Прокладка трубы от колодца до дома</li>
+                        <li>Утепление ввода в дом</li>
+                        <li>Разводка труб по дому</li>
+                        <li>Установка запорной арматуры</li>
+                    </ul>
+
+                    <div class="price-table-wrapper">
+                        <h2 class="price-table-title">Стоимость работ</h2>
+                        <table class="price-table">
+                            <thead>
+                                <tr><th>Наименование работ</th><th>Ед. изм.</th><th>Цена</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Монтаж погружного насоса</td><td>комплект</td><td class="price">от 8 000 руб.</td></tr>
+                                <tr><td>Монтаж насосной станции</td><td>комплект</td><td class="price">от 6 000 руб.</td></tr>
+                                <tr><td>Установка гидроаккумулятора</td><td>шт.</td><td class="price">от 3 500 руб.</td></tr>
+                                <tr><td>Прокладка трубы ПНД 32мм</td><td>п.м.</td><td class="price">от 800 руб.</td></tr>
+                                <tr><td>Утепление трубы</td><td>п.м.</td><td class="price">от 350 руб.</td></tr>
+                                <tr><td>Ввод в дом через стену</td><td>шт.</td><td class="price">от 3 000 руб.</td></tr>
+                                <tr><td>Разводка труб (полипропилен)</td><td>точка</td><td class="price">от 2 500 руб.</td></tr>
+                                <tr><td>Установка фильтра грубой очистки</td><td>шт.</td><td class="price">от 1 500 руб.</td></tr>
+                                <tr><td>Водоснабжение "под ключ" (стандарт)</td><td>комплект</td><td class="price">от 25 000 руб.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="cta-banner">
+                        <h2>Закажите водоснабжение</h2>
+                        <p>Рассчитаем стоимость для вашего дома бесплатно</p>
+                        <button class="btn btn-lg" onclick="openModal()">Получить расчет</button>
+                    </div>
+
+                    <div class="service-gallery-section">
+                        <h2>Фото и видео наших работ</h2>
+                        <div class="service-media-grid">
+                            <div class="service-media-item" data-type="image" data-src="img/vodosnab/2026-02-05 21.20.58.jpg">
+                                <img src="img/vodosnab/2026-02-05 21.20.58.jpg" alt="Водоснабжение частного дома" loading="lazy">
+                            </div>
+                            <div class="service-media-item" data-type="image" data-src="img/vodosnab/2026-02-05 21.21.20.jpg">
+                                <img src="img/vodosnab/2026-02-05 21.21.20.jpg" alt="Водоснабжение частного дома" loading="lazy">
+                            </div>
+                            <div class="service-media-item" data-type="image" data-src="img/vodosnab/2026-02-05 21.21.29.jpg">
+                                <img src="img/vodosnab/2026-02-05 21.21.29.jpg" alt="Водоснабжение частного дома" loading="lazy">
+                            </div>
+                            <div class="service-media-item" data-type="image" data-src="img/vodosnab/2026-02-05 21.21.38.jpg">
+                                <img src="img/vodosnab/2026-02-05 21.21.38.jpg" alt="Водоснабжение частного дома" loading="lazy">
+                            </div>
+                            <div class="service-media-item" data-type="image" data-src="img/vodosnab/2026-02-05 21.21.47.jpg">
+                                <img src="img/vodosnab/2026-02-05 21.21.47.jpg" alt="Водоснабжение частного дома" loading="lazy">
+                            </div>
+                            <div class="service-media-item" data-type="image" data-src="img/vodosnab/2026-02-05 21.22.00.jpg">
+                                <img src="img/vodosnab/2026-02-05 21.22.00.jpg" alt="Водоснабжение частного дома" loading="lazy">
+                            </div>
+                            <div class="service-media-item" data-type="image" data-src="img/vodosnab/2026-02-05 21.22.15.jpg">
+                                <img src="img/vodosnab/2026-02-05 21.22.15.jpg" alt="Водоснабжение частного дома" loading="lazy">
+                            </div>
+                            <div class="service-media-item" data-type="image" data-src="img/vodosnab/2026-02-05 21.22.30.jpg">
+                                <img src="img/vodosnab/2026-02-05 21.22.30.jpg" alt="Водоснабжение частного дома" loading="lazy">
+                            </div>
+                            <div class="service-media-item" data-type="image" data-src="img/vodosnab/2026-02-05 21.22.39.jpg">
+                                <img src="img/vodosnab/2026-02-05 21.22.39.jpg" alt="Водоснабжение частного дома" loading="lazy">
+                            </div>
+                            <div class="service-media-item" data-type="video" data-src="img/vodosnab/IMG_0021.MOV">
+                                <video muted>
+                                    <source src="img/vodosnab/IMG_0021.MOV" type="video/quicktime">
+                                </video>
+                                <div class="play-icon">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M8 5v14l11-7z"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="service-media-item" data-type="video" data-src="img/vodosnab/IMG_0022.MOV">
+                                <video muted>
+                                    <source src="img/vodosnab/IMG_0022.MOV" type="video/quicktime">
+                                </video>
+                                <div class="play-icon">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M8 5v14l11-7z"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="service-media-item" data-type="video" data-src="img/vodosnab/IMG_1340.MP4">
+                                <video muted>
+                                    <source src="img/vodosnab/IMG_1340.MP4" type="video/mp4">
+                                </video>
+                                <div class="play-icon">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M8 5v14l11-7z"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <aside class="service-sidebar">
+                    <div class="sidebar-card">
+                        <h3>Позвоните нам</h3>
+                        <a href="tel:+79687971707" class="sidebar-phone">+7 (968) 797-17-07</a>
+                        <p class="sidebar-schedule">Ежедневно с 8:00 до 21:00</p>
+                        <button class="btn btn-primary btn-block" onclick="openModal()">Заказать звонок</button>
+                    </div>
+                    <div class="sidebar-card">
+                        <h3>Другие услуги</h3>
+                        <nav class="quick-links">
+                            <a href="kopka-kolodcev.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Копка колодцев</a>
+                            <a href="burenie-kolodcev.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Бурение колодцев</a>
+                            <a href="chistka-remont.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Чистка и ремонт колодцев</a>
+                            <a href="uglublenie.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Углубление колодцев</a>
+                            <a href="domiki.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Домики для колодцев</a>
+                            <a href="kolca-zhbi.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Кольца ЖБИ</a>
+                            <a href="septiki.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Септики</a>
+                            <a href="otoplenie.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Отопление</a>
+                            <a href="drenaj.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Дренаж</a>
+                        </nav>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer"><div class="container"><div class="footer-bottom"><p>&copy; 2025 AquaMSK. Все права защищены.</p><div class="footer-legal"><a href="privacy-policy.html">Политика конфиденциальности</a><span class="footer-separator">•</span><a href="https://rfront.ru" target="_blank" rel="noopener noreferrer" class="footer-developer">Разработка сайта — <strong>rfront</strong></a></div></div></div></footer>
+
+    <div class="modal" id="callbackModal">
+        <div class="modal-overlay" onclick="closeModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+            <h3 class="modal-title">Заказать звонок</h3>
+            <form id="modalForm" class="modal-form">
+                <div class="form-group"><input type="text" name="name" placeholder="Ваше имя" required></div>
+                <div class="form-group"><input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required></div>
+                <div class="form-group form-checkbox"><input type="checkbox" id="modalConsent" name="consent" required><label for="modalConsent">Согласен с <a href="privacy-policy.html">политикой конфиденциальности</a></label></div>
+                <button type="submit" class="btn btn-primary btn-lg btn-block">Перезвоните мне</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="video-modal" id="videoModal">
+        <div class="video-modal-content">
+            <button class="video-modal-close" aria-label="Закрыть">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"/>
+                    <line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+            </button>
+            <video id="videoPlayer" controls></video>
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" onclick="closeLightbox()" aria-label="Закрыть">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="18" y1="6" x2="6" y2="18"/>
+                <line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+        </button>
+        <button class="lightbox-prev" onclick="prevImage()" aria-label="Предыдущее">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="15 18 9 12 15 6"/>
+            </svg>
+        </button>
+        <button class="lightbox-next" onclick="nextImage()" aria-label="Следующее">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="9 18 15 12 9 6"/>
+            </svg>
+        </button>
+        <img class="lightbox-image" id="lightboxImage" src="" alt="">
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

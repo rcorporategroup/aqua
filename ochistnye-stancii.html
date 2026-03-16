@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Автономные очистные станции Топас, Юнилос, Астра. Установка под ключ в Москве и МО.">
+    <title>Автономные очистные станции - установка | AquaMSK</title>
+    <link rel="icon" type="image/png" href="aQUAMSC.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header" id="header"><div class="container"><div class="header-content"><a href="index.html" class="logo"><img src="aQUAMSC.png" alt="AquaMSK" class="logo-img"><span class="logo-text">AquaMSK</span></a><nav class="nav" id="nav"><a href="index.html" class="nav-link">Главная</a><a href="index.html#services" class="nav-link">Услуги</a><a href="index.html#contacts" class="nav-link">Контакты</a></nav><div class="header-actions"><a href="tel:+79687971707" class="phone"><span>+7 (968) 797-17-07</span></a><button class="btn btn-header" onclick="openModal()">Заказать звонок</button></div><button class="mobile-toggle" id="mobileToggle"><span></span><span></span><span></span></button></div></div></header>
+
+    <section class="page-hero"><div class="container"><div class="breadcrumbs"><a href="index.html">Главная</a><span>/</span><span class="current">Очистные станции</span></div><h1 class="page-title">Автономные очистные станции</h1><p class="page-description">Станции биологической очистки для загородных домов. Очистка сточных вод до 98%.</p></div></section>
+
+    <section class="service-content"><div class="container"><div class="service-grid"><div class="service-main">
+        <h2>Станции биологической очистки</h2>
+        <p>Современные очистные станции (ЛОС) обеспечивают очистку сточных вод до 98%. Очищенную воду можно использовать для полива или сбрасывать в грунт без вреда для экологии.</p>
+
+        <h2>Преимущества станций</h2>
+        <ul><li>Очистка до 98% — без запаха</li><li>Не требует откачки ассенизатором</li><li>Компактные размеры</li><li>Долгий срок службы (50+ лет)</li><li>Энергонезависимые модели доступны</li></ul>
+
+        <div class="price-table-wrapper"><h2 class="price-table-title">Стоимость станций с установкой</h2>
+        <table class="price-table"><thead><tr><th>Модель</th><th>Производительность</th><th>Цена под ключ</th></tr></thead>
+        <tbody>
+            <tr><td>Топас 4</td><td>4 человека</td><td class="price">от 95 000 руб.</td></tr>
+            <tr><td>Топас 5</td><td>5 человек</td><td class="price">от 105 000 руб.</td></tr>
+            <tr><td>Топас 8</td><td>8 человек</td><td class="price">от 135 000 руб.</td></tr>
+            <tr><td>Юнилос Астра 3</td><td>3 человека</td><td class="price">от 85 000 руб.</td></tr>
+            <tr><td>Юнилос Астра 5</td><td>5 человек</td><td class="price">от 98 000 руб.</td></tr>
+            <tr><td>Юнилос Астра 8</td><td>8 человек</td><td class="price">от 125 000 руб.</td></tr>
+        </tbody></table></div>
+
+        <div class="price-table-wrapper"><h2 class="price-table-title">Что входит в установку</h2>
+        <table class="price-table"><thead><tr><th>Работы</th></tr></thead>
+        <tbody>
+            <tr><td>Доставка станции на участок</td></tr>
+            <tr><td>Земляные работы (котлован)</td></tr>
+            <tr><td>Установка и выравнивание станции</td></tr>
+            <tr><td>Подключение к дому</td></tr>
+            <tr><td>Пусконаладочные работы</td></tr>
+            <tr><td>Инструктаж по эксплуатации</td></tr>
+            <tr><td>Гарантия 2 года</td></tr>
+        </tbody></table></div>
+
+        <div class="cta-banner"><h2>Закажите очистную станцию</h2><p>Подберем оптимальную модель для вашего дома</p><button class="btn btn-lg" onclick="openModal()">Получить консультацию</button></div>
+    </div>
+    <aside class="service-sidebar"><div class="sidebar-card"><h3>Позвоните нам</h3><a href="tel:+79687971707" class="sidebar-phone">+7 (968) 797-17-07</a><button class="btn btn-primary btn-block" onclick="openModal()">Заказать звонок</button></div></aside>
+    </div></div></section>
+
+    <footer class="footer"><div class="container"><div class="footer-bottom"><p>&copy; 2025 AquaMSK</p><a href="privacy-policy.html">Политика конфиденциальности</a></div></div></footer>
+    <div class="modal" id="callbackModal"><div class="modal-overlay" onclick="closeModal()"></div><div class="modal-content"><button class="modal-close" onclick="closeModal()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button><h3 class="modal-title">Заказать звонок</h3><form id="modalForm" class="modal-form"><div class="form-group"><input type="text" name="name" placeholder="Ваше имя" required></div><div class="form-group"><input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required></div><div class="form-group form-checkbox"><input type="checkbox" id="modalConsent" name="consent" required><label for="modalConsent">Согласен с <a href="privacy-policy.html">политикой конфиденциальности</a></label></div><button type="submit" class="btn btn-primary btn-lg btn-block">Перезвоните мне</button></form></div></div>
+    <script src="script.js"></script>
+</body>
+</html>
