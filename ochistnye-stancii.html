@@ -3,54 +3,583 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Автономные очистные станции Топас, Юнилос, Астра. Установка под ключ в Москве и МО.">
-    <title>Автономные очистные станции - установка | AquaMSK</title>
+    <meta name="description" content="Автономные очистные станции ЛОС: Топас, Евролос, Юнилос, Евробион, Тверь. Подбор по числу жильцов и грунту. Монтаж от 25 000 руб. Москва и МО.">
+    <title>Септик ЛОС (Топас, Евролос, Юнилос, Евробион, Тверь) - установка | AquaMSK</title>
     <link rel="icon" type="image/png" href="aQUAMSC.png">
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header class="header" id="header"><div class="container"><div class="header-content"><a href="index.html" class="logo"><img src="aQUAMSC.png" alt="AquaMSK" class="logo-img"><span class="logo-text">AquaMSK</span></a><nav class="nav" id="nav"><a href="index.html" class="nav-link">Главная</a><a href="index.html#services" class="nav-link">Услуги</a><a href="index.html#contacts" class="nav-link">Контакты</a></nav><div class="header-actions"><a href="tel:+79687971707" class="phone"><span>+7 (968) 797-17-07</span></a><button class="btn btn-header" onclick="openModal()">Заказать звонок</button></div><button class="mobile-toggle" id="mobileToggle"><span></span><span></span><span></span></button></div></div></header>
 
-    <section class="page-hero"><div class="container"><div class="breadcrumbs"><a href="index.html">Главная</a><span>/</span><span class="current">Очистные станции</span></div><h1 class="page-title">Автономные очистные станции</h1><p class="page-description">Станции биологической очистки для загородных домов. Очистка сточных вод до 98%.</p></div></section>
-
-    <section class="service-content"><div class="container"><div class="service-grid"><div class="service-main">
-        <h2>Станции биологической очистки</h2>
-        <p>Современные очистные станции (ЛОС) обеспечивают очистку сточных вод до 98%. Очищенную воду можно использовать для полива или сбрасывать в грунт без вреда для экологии.</p>
-
-        <h2>Преимущества станций</h2>
-        <ul><li>Очистка до 98% — без запаха</li><li>Не требует откачки ассенизатором</li><li>Компактные размеры</li><li>Долгий срок службы (50+ лет)</li><li>Энергонезависимые модели доступны</li></ul>
-
-        <div class="price-table-wrapper"><h2 class="price-table-title">Стоимость станций с установкой</h2>
-        <table class="price-table"><thead><tr><th>Модель</th><th>Производительность</th><th>Цена под ключ</th></tr></thead>
-        <tbody>
-            <tr><td>Топас 4</td><td>4 человека</td><td class="price">от 95 000 руб.</td></tr>
-            <tr><td>Топас 5</td><td>5 человек</td><td class="price">от 105 000 руб.</td></tr>
-            <tr><td>Топас 8</td><td>8 человек</td><td class="price">от 135 000 руб.</td></tr>
-            <tr><td>Юнилос Астра 3</td><td>3 человека</td><td class="price">от 85 000 руб.</td></tr>
-            <tr><td>Юнилос Астра 5</td><td>5 человек</td><td class="price">от 98 000 руб.</td></tr>
-            <tr><td>Юнилос Астра 8</td><td>8 человек</td><td class="price">от 125 000 руб.</td></tr>
-        </tbody></table></div>
-
-        <div class="price-table-wrapper"><h2 class="price-table-title">Что входит в установку</h2>
-        <table class="price-table"><thead><tr><th>Работы</th></tr></thead>
-        <tbody>
-            <tr><td>Доставка станции на участок</td></tr>
-            <tr><td>Земляные работы (котлован)</td></tr>
-            <tr><td>Установка и выравнивание станции</td></tr>
-            <tr><td>Подключение к дому</td></tr>
-            <tr><td>Пусконаладочные работы</td></tr>
-            <tr><td>Инструктаж по эксплуатации</td></tr>
-            <tr><td>Гарантия 2 года</td></tr>
-        </tbody></table></div>
-
-        <div class="cta-banner"><h2>Закажите очистную станцию</h2><p>Подберем оптимальную модель для вашего дома</p><button class="btn btn-lg" onclick="openModal()">Получить консультацию</button></div>
+    <!-- PRELOADER -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo">
+                <img src="aQUAMSC.png" alt="AquaMSK">
+                <span class="preloader-logo-text">Aqua<span>MSK</span></span>
+            </div>
+            <div class="preloader-water">
+                <div class="preloader-drop"></div>
+                <div class="preloader-drop"></div>
+                <div class="preloader-drop"></div>
+                <div class="preloader-ripple"></div>
+                <div class="preloader-ripple"></div>
+            </div>
+            <div class="preloader-progress">
+                <div class="preloader-progress-bar"></div>
+            </div>
+        </div>
     </div>
-    <aside class="service-sidebar"><div class="sidebar-card"><h3>Позвоните нам</h3><a href="tel:+79687971707" class="sidebar-phone">+7 (968) 797-17-07</a><button class="btn btn-primary btn-block" onclick="openModal()">Заказать звонок</button></div></aside>
-    </div></div></section>
 
-    <footer class="footer"><div class="container"><div class="footer-bottom"><p>&copy; 2025 AquaMSK</p><a href="privacy-policy.html">Политика конфиденциальности</a></div></div></footer>
-    <div class="modal" id="callbackModal"><div class="modal-overlay" onclick="closeModal()"></div><div class="modal-content"><button class="modal-close" onclick="closeModal()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button><h3 class="modal-title">Заказать звонок</h3><form id="modalForm" class="modal-form"><div class="form-group"><input type="text" name="name" placeholder="Ваше имя" required></div><div class="form-group"><input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required></div><div class="form-group form-checkbox"><input type="checkbox" id="modalConsent" name="consent" required><label for="modalConsent">Согласен с <a href="privacy-policy.html">политикой конфиденциальности</a></label></div><button type="submit" class="btn btn-primary btn-lg btn-block">Перезвоните мне</button></form></div></div>
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <img src="aQUAMSC.png" alt="AquaMSK" class="logo-img">
+                    <span class="logo-text">AquaMSK</span>
+                </a>
+                <nav class="nav" id="nav">
+                    <a href="index.html" class="nav-link">Главная</a>
+                    <a href="index.html#services" class="nav-link">Услуги</a>
+                    <a href="index.html#works" class="nav-link">Наши работы</a>
+                    <a href="index.html#contacts" class="nav-link">Контакты</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="tel:+79687971707" class="phone">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <span>+7 (968) 797-17-07</span>
+                    </a>
+                    <button class="btn btn-header" onclick="openModal()">Заказать звонок</button>
+                </div>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Меню">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <div class="breadcrumbs">
+                <a href="index.html">Главная</a>
+                <span>/</span>
+                <a href="index.html#services">Услуги</a>
+                <span>/</span>
+                <span class="current">Очистные станции ЛОС</span>
+            </div>
+            <h1 class="page-title">Септик ЛОС — Локальные очистные станции</h1>
+            <p class="page-description">Топас, Евролос, Юнилос, Евробион, Тверь — профессиональный подбор и монтаж под ключ. Стандартная установка от 25 000 руб.</p>
+        </div>
+    </section>
+
+    <section class="service-content">
+        <div class="container">
+            <div class="service-grid">
+                <div class="service-main">
+
+                    <h2>Что такое ЛОС (Локальная очистная станция)?</h2>
+                    <p>ЛОС — это современная система биологической очистки сточных вод, которая обеспечивает степень очистки до 98%. В отличие от обычного септика, станция не накапливает отходы, а полностью перерабатывает их в технически чистую воду, пригодную для полива или сброса в грунт.</p>
+                    <p>Компания AquaMSK является официальным монтажником всех ведущих брендов ЛОС: <strong>Топас, Евролос, Юнилос, Евробион, Тверь</strong>. Мы подберём оптимальную модель под ваш участок, количество жильцов и тип грунта.</p>
+
+                    <!-- INTERACTIVE LOS SELECTOR -->
+                    <div class="los-section">
+                        <div class="los-selector-title">Подбор ЛОС под ваш объект</div>
+                        <div class="los-selector-subtitle">Выберите параметры — мы покажем подходящие модели</div>
+
+                        <div class="los-filters">
+                            <div class="los-filter-group">
+                                <span class="los-filter-label">👥 Количество постоянных жителей:</span>
+                                <div class="los-filter-options">
+                                    <button class="los-filter-btn active" data-filter-type="people" data-value="all">Все</button>
+                                    <button class="los-filter-btn" data-filter-type="people" data-value="2">1–2 чел.</button>
+                                    <button class="los-filter-btn" data-filter-type="people" data-value="4">3–4 чел.</button>
+                                    <button class="los-filter-btn" data-filter-type="people" data-value="6">5–6 чел.</button>
+                                    <button class="los-filter-btn" data-filter-type="people" data-value="8">7–8 чел.</button>
+                                    <button class="los-filter-btn" data-filter-type="people" data-value="10">9–10 чел.</button>
+                                    <button class="los-filter-btn" data-filter-type="people" data-value="15">10+ чел.</button>
+                                </div>
+                            </div>
+
+                            <div class="los-filter-group">
+                                <span class="los-filter-label">🌱 Тип грунта на участке:</span>
+                                <div class="los-filter-options">
+                                    <button class="los-filter-btn active" data-filter-type="soil" data-value="all">Любой</button>
+                                    <button class="los-filter-btn" data-filter-type="soil" data-value="sand">Песок / супесь</button>
+                                    <button class="los-filter-btn" data-filter-type="soil" data-value="loam">Суглинок / суглинок</button>
+                                    <button class="los-filter-btn" data-filter-type="soil" data-value="clay">Глина</button>
+                                    <button class="los-filter-btn" data-filter-type="soil" data-value="high_gw">Высокий УГВ</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="los-results-title">Подходящие модели станций</div>
+
+                        <div class="los-brands-grid">
+
+                            <!-- ТОПАС -->
+                            <div class="los-brand-card recommended"
+                                data-min-people="1" data-max-people="5"
+                                data-soils="sand,loam,clay,high_gw,all">
+                                <div class="los-brand-name">Топас</div>
+                                <div class="los-brand-model">Topas 4 / Topas 5 — до 5 человек</div>
+                                <ul class="los-brand-features">
+                                    <li>Очистка до 98%, без запаха</li>
+                                    <li>Работает при высоком УГВ</li>
+                                    <li>Компактный — 1×1×2,5 м</li>
+                                    <li>Подходит для глины и суглинка</li>
+                                </ul>
+                                <div class="los-brand-price">от 95 000 руб.</div>
+                                <div class="los-brand-install">+ монтаж от 25 000 руб.</div>
+                                <button class="btn btn-service btn-block" onclick="openModal()">Заказать</button>
+                            </div>
+
+                            <div class="los-brand-card"
+                                data-min-people="6" data-max-people="8"
+                                data-soils="sand,loam,clay,high_gw,all">
+                                <div class="los-brand-name">Топас</div>
+                                <div class="los-brand-model">Topas 8 — до 8 человек</div>
+                                <ul class="los-brand-features">
+                                    <li>Увеличенный объём камер</li>
+                                    <li>Принудительный сброс сточных вод</li>
+                                    <li>Энергопотребление 1,5 кВт/сут</li>
+                                    <li>Гарантия 2 года от производителя</li>
+                                </ul>
+                                <div class="los-brand-price">от 135 000 руб.</div>
+                                <div class="los-brand-install">+ монтаж от 25 000 руб.</div>
+                                <button class="btn btn-service btn-block" onclick="openModal()">Заказать</button>
+                            </div>
+
+                            <!-- ЮНИЛОС -->
+                            <div class="los-brand-card recommended"
+                                data-min-people="1" data-max-people="4"
+                                data-soils="sand,loam,all">
+                                <div class="los-brand-name">Юнилос</div>
+                                <div class="los-brand-model">Юнилос Астра 3 / Астра 5</div>
+                                <ul class="los-brand-features">
+                                    <li>Лучшая цена в своём классе</li>
+                                    <li>Отечественный производитель</li>
+                                    <li>Простое обслуживание</li>
+                                    <li>Хорошо в супесях и песках</li>
+                                </ul>
+                                <div class="los-brand-price">от 85 000 руб.</div>
+                                <div class="los-brand-install">+ монтаж от 25 000 руб.</div>
+                                <button class="btn btn-service btn-block" onclick="openModal()">Заказать</button>
+                            </div>
+
+                            <div class="los-brand-card"
+                                data-min-people="5" data-max-people="8"
+                                data-soils="sand,loam,all">
+                                <div class="los-brand-name">Юнилос</div>
+                                <div class="los-brand-model">Юнилос Астра 8</div>
+                                <ul class="los-brand-features">
+                                    <li>Для семьи до 8 человек</li>
+                                    <li>Низкое энергопотребление</li>
+                                    <li>Принудительная и самотечная версии</li>
+                                    <li>Подходит для дачного использования</li>
+                                </ul>
+                                <div class="los-brand-price">от 125 000 руб.</div>
+                                <div class="los-brand-install">+ монтаж от 25 000 руб.</div>
+                                <button class="btn btn-service btn-block" onclick="openModal()">Заказать</button>
+                            </div>
+
+                            <!-- ЕВРОЛОС -->
+                            <div class="los-brand-card"
+                                data-min-people="1" data-max-people="5"
+                                data-soils="sand,loam,clay,all">
+                                <div class="los-brand-name">Евролос</div>
+                                <div class="los-brand-model">Евролос Про 4 / Про 5</div>
+                                <ul class="los-brand-features">
+                                    <li>Российская технология UASB</li>
+                                    <li>Работает без электричества (базовая)</li>
+                                    <li>Морозостойкий корпус до -35°C</li>
+                                    <li>Для суглинистых грунтов</li>
+                                </ul>
+                                <div class="los-brand-price">от 90 000 руб.</div>
+                                <div class="los-brand-install">+ монтаж от 25 000 руб.</div>
+                                <button class="btn btn-service btn-block" onclick="openModal()">Заказать</button>
+                            </div>
+
+                            <div class="los-brand-card"
+                                data-min-people="6" data-max-people="10"
+                                data-soils="sand,loam,clay,all">
+                                <div class="los-brand-name">Евролос</div>
+                                <div class="los-brand-model">Евролос Про 8 / Про 10</div>
+                                <ul class="los-brand-features">
+                                    <li>Большая семья или коттедж</li>
+                                    <li>Работает на периодической нагрузке</li>
+                                    <li>Система аварийного перелива</li>
+                                    <li>Сертификат соответствия РФ</li>
+                                </ul>
+                                <div class="los-brand-price">от 130 000 руб.</div>
+                                <div class="los-brand-install">+ монтаж от 25 000 руб.</div>
+                                <button class="btn btn-service btn-block" onclick="openModal()">Заказать</button>
+                            </div>
+
+                            <!-- ЕВРОБИОН -->
+                            <div class="los-brand-card"
+                                data-min-people="1" data-max-people="4"
+                                data-soils="sand,loam,high_gw,all">
+                                <div class="los-brand-name">Евробион</div>
+                                <div class="los-brand-model">Евробион 4 / Евробион 5</div>
+                                <ul class="los-brand-features">
+                                    <li>Модульная конструкция</li>
+                                    <li>Принудительный сброс (при УГВ)</li>
+                                    <li>Тихая работа компрессора</li>
+                                    <li>Оптимален для высокого УГВ</li>
+                                </ul>
+                                <div class="los-brand-price">от 92 000 руб.</div>
+                                <div class="los-brand-install">+ монтаж от 25 000 руб.</div>
+                                <button class="btn btn-service btn-block" onclick="openModal()">Заказать</button>
+                            </div>
+
+                            <div class="los-brand-card"
+                                data-min-people="5" data-max-people="10"
+                                data-soils="sand,loam,high_gw,all">
+                                <div class="los-brand-name">Евробион</div>
+                                <div class="los-brand-model">Евробион 8 / Евробион 10</div>
+                                <ul class="los-brand-features">
+                                    <li>Для больших домов и коттеджей</li>
+                                    <li>Внешний обогрев воздуховода</li>
+                                    <li>Устойчив к всплытию в грунтах</li>
+                                    <li>Гарантия 3 года</li>
+                                </ul>
+                                <div class="los-brand-price">от 140 000 руб.</div>
+                                <div class="los-brand-install">+ монтаж от 25 000 руб.</div>
+                                <button class="btn btn-service btn-block" onclick="openModal()">Заказать</button>
+                            </div>
+
+                            <!-- ТВЕРЬ -->
+                            <div class="los-brand-card"
+                                data-min-people="1" data-max-people="6"
+                                data-soils="sand,loam,clay,all">
+                                <div class="los-brand-name">Тверь</div>
+                                <div class="los-brand-model">Тверь-0.5 / Тверь-1.0</div>
+                                <ul class="los-brand-features">
+                                    <li>Бюджетный вариант без потери качества</li>
+                                    <li>Цельный корпус из ПЭНД</li>
+                                    <li>Простая установка и обслуживание</li>
+                                    <li>Подходит для разных типов грунта</li>
+                                </ul>
+                                <div class="los-brand-price">от 78 000 руб.</div>
+                                <div class="los-brand-install">+ монтаж от 25 000 руб.</div>
+                                <button class="btn btn-service btn-block" onclick="openModal()">Заказать</button>
+                            </div>
+
+                            <!-- БОЛЬШАЯ НАГРУЗКА -->
+                            <div class="los-brand-card"
+                                data-min-people="10" data-max-people="999"
+                                data-soils="sand,loam,clay,high_gw,all">
+                                <div class="los-brand-name">Топас / Евролос</div>
+                                <div class="los-brand-model">Модели 15–25+, индивидуальный расчёт</div>
+                                <ul class="los-brand-features">
+                                    <li>Для домов постоянного проживания 10+ чел.</li>
+                                    <li>Для коттеджных посёлков и объектов</li>
+                                    <li>Проектирование и согласование</li>
+                                    <li>Гарантия и сервисное обслуживание</li>
+                                </ul>
+                                <div class="los-brand-price">Цена по запросу</div>
+                                <div class="los-brand-install">+ монтаж от 40 000 руб.</div>
+                                <button class="btn btn-service btn-block" onclick="openModal()">Получить расчёт</button>
+                            </div>
+
+                        </div>
+
+                        <div id="losNoResults" style="display:none; text-align:center; padding:30px; color:#6b7280;">
+                            По выбранным параметрам подходят все модели — позвоните нам для бесплатной консультации.
+                        </div>
+
+                        <div class="los-note">
+                            <strong>Как выбрать?</strong> Если грунт на участке — песок или супесь, подойдёт любая модель с самотечным сбросом. При глинистом грунте или высоком уровне грунтовых вод необходима <strong>принудительная откачка очищенной воды</strong> — уточните это при заказе. Наш специалист приедет бесплатно и подберёт оптимальное решение.
+                        </div>
+                    </div>
+
+                    <!-- WHAT'S INCLUDED -->
+                    <h2>Что входит в стандартный монтаж от 25 000 руб.</h2>
+                    <ul>
+                        <li>Доставка станции до участка (в пределах 50 км от МКАД)</li>
+                        <li>Разметка и земляные работы (рытьё котлована)</li>
+                        <li>Установка и выравнивание станции по горизонту</li>
+                        <li>Подключение трубопровода от дома</li>
+                        <li>Подключение электрики компрессора</li>
+                        <li>Пусконаладочные работы</li>
+                        <li>Инструктаж по эксплуатации и обслуживанию</li>
+                        <li>Гарантия на монтажные работы — 2 года</li>
+                    </ul>
+
+                    <!-- PRICE TABLE -->
+                    <div class="price-table-wrapper">
+                        <h2 class="price-table-title">Стоимость монтажа ЛОС</h2>
+                        <table class="price-table">
+                            <thead>
+                                <tr>
+                                    <th>Объём работ</th>
+                                    <th>Включено</th>
+                                    <th>Цена</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Стандартный монтаж (до 2 м глубины)</td>
+                                    <td>Котлован, установка, подключение</td>
+                                    <td class="price">от 25 000 руб.</td>
+                                </tr>
+                                <tr>
+                                    <td>Монтаж на высоком УГВ</td>
+                                    <td>+ якорение, принудительный сброс</td>
+                                    <td class="price">от 35 000 руб.</td>
+                                </tr>
+                                <tr>
+                                    <td>Монтаж в глинистом грунте</td>
+                                    <td>+ дренаж, обратная засыпка щебнем</td>
+                                    <td class="price">от 40 000 руб.</td>
+                                </tr>
+                                <tr>
+                                    <td>Подводящий трубопровод</td>
+                                    <td>1 п.м. от дома до станции</td>
+                                    <td class="price">от 1 200 руб./п.м.</td>
+                                </tr>
+                                <tr>
+                                    <td>Дренажный колодец (сброс воды)</td>
+                                    <td>Для глинистых грунтов</td>
+                                    <td class="price">от 18 000 руб.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- COMPARISON TABLE -->
+                    <div class="price-table-wrapper">
+                        <h2 class="price-table-title">Сравнение брендов ЛОС</h2>
+                        <table class="price-table">
+                            <thead>
+                                <tr>
+                                    <th>Бренд</th>
+                                    <th>Очистка</th>
+                                    <th>При высоком УГВ</th>
+                                    <th>Цена от</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Топас</strong></td>
+                                    <td>до 98%</td>
+                                    <td>✅ Есть версия</td>
+                                    <td class="price">95 000 руб.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Юнилос</strong></td>
+                                    <td>до 97%</td>
+                                    <td>⚠️ Ограниченно</td>
+                                    <td class="price">85 000 руб.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Евролос</strong></td>
+                                    <td>до 98%</td>
+                                    <td>✅ Есть версия</td>
+                                    <td class="price">90 000 руб.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Евробион</strong></td>
+                                    <td>до 98%</td>
+                                    <td>✅ Принудительный сброс</td>
+                                    <td class="price">92 000 руб.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Тверь</strong></td>
+                                    <td>до 96%</td>
+                                    <td>⚠️ С доп. оборудованием</td>
+                                    <td class="price">78 000 руб.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h2>Преимущества ЛОС перед обычным септиком</h2>
+                    <ul>
+                        <li>Степень очистки до 98% — нет неприятного запаха</li>
+                        <li>Не требует откачки ассенизатором (только раз в год техобслуживание)</li>
+                        <li>Компактный корпус — 1×1×2,5 м, не занимает много места</li>
+                        <li>Очищенную воду можно сбрасывать в грунт или использовать для полива</li>
+                        <li>Срок службы корпуса — более 50 лет</li>
+                        <li>Не зависит от уровня грунтовых вод (при правильном выборе модели)</li>
+                    </ul>
+
+                    <div class="cta-banner">
+                        <h2>Подберём ЛОС для вашего участка бесплатно</h2>
+                        <p>Бесплатный выезд специалиста — осмотр грунта, оценка УГВ, подбор модели и составление сметы</p>
+                        <button class="btn btn-lg" onclick="openModal()">Получить консультацию</button>
+                    </div>
+
+                </div>
+
+                <aside class="service-sidebar">
+                    <div class="sidebar-card">
+                        <h3>Позвоните нам</h3>
+                        <a href="tel:+79687971707" class="sidebar-phone">+7 (968) 797-17-07</a>
+                        <p class="sidebar-schedule">Ежедневно с 8:00 до 21:00</p>
+                        <button class="btn btn-primary btn-block" onclick="openModal()">Заказать звонок</button>
+                    </div>
+                    <div class="sidebar-card" style="background:linear-gradient(135deg,#f0fdf4,#dcfce7); border:2px solid #86efac;">
+                        <h3 style="color:#166534;">✅ Монтаж от 25 000 р.</h3>
+                        <p style="font-size:14px;color:#166534;margin-bottom:8px;">Стандартная установка любой модели ЛОС включает все работы под ключ</p>
+                        <button class="btn btn-block" style="background:#16a34a;color:white;" onclick="openModal()">Узнать цену</button>
+                    </div>
+                    <div class="sidebar-card">
+                        <h3>Другие услуги</h3>
+                        <nav class="quick-links">
+                            <a href="septiki.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Септики из колец</a>
+                            <a href="kopka-kolodcev.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Копка колодцев</a>
+                            <a href="vodosnabzhenie.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Водоснабжение</a>
+                            <a href="drenaj.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Дренаж</a>
+                            <a href="otoplenie.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Отопление</a>
+                        </nav>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <img src="aQUAMSC.png" alt="AquaMSK" class="logo-img">
+                        <span>AquaMSK</span>
+                    </a>
+                    <p class="footer-desc">Профессиональные услуги по монтажу инженерных систем в Москве и Московской области.</p>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Услуги</h4>
+                    <ul class="footer-links">
+                        <li><a href="kopka-kolodcev.html">Копка колодцев</a></li>
+                        <li><a href="septiki.html">Септики из колец</a></li>
+                        <li><a href="ochistnye-stancii.html">Очистные станции ЛОС</a></li>
+                        <li><a href="vodosnabzhenie.html">Водоснабжение</a></li>
+                        <li><a href="drenaj.html">Дренаж</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Контакты</h4>
+                    <ul class="footer-contacts">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72"/></svg>
+                            <a href="tel:+79687971707">+7 (968) 797-17-07</a>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Москва и МО</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AquaMSK. Все права защищены.</p>
+                <div class="footer-legal">
+                    <a href="privacy-policy.html">Политика конфиденциальности</a>
+                    <span class="footer-separator">•</span>
+                    <a href="https://rfront.ru" target="_blank" rel="noopener noreferrer" class="footer-developer">
+                        Разработка сайта — <strong>Rfront</strong>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Callback Modal -->
+    <div class="modal" id="callbackModal">
+        <div class="modal-overlay" onclick="closeModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()" aria-label="Закрыть">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <h3 class="modal-title">Заказать звонок</h3>
+            <p class="modal-subtitle">Перезвоним в течение 15 минут</p>
+            <form id="modalForm" class="modal-form">
+                <div class="form-group"><input type="text" name="name" placeholder="Ваше имя" required></div>
+                <div class="form-group"><input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required></div>
+                <div class="form-group form-checkbox">
+                    <input type="checkbox" id="modalConsent" name="consent" required>
+                    <label for="modalConsent">Я принимаю <button type="button" class="doc-link" onclick="openDocModal('oferta')">договор-оферту</button> и <button type="button" class="doc-link" onclick="openDocModal('privacy')">политику конфиденциальности</button></label>
+                </div>
+                <button type="submit" class="btn btn-primary btn-lg btn-block">Перезвоните мне</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Legal Document Modal: Оферта -->
+    <div class="doc-modal" id="docModal_oferta">
+        <div class="doc-modal-overlay"></div>
+        <div class="doc-modal-content">
+            <div class="doc-modal-header">
+                <h2 class="doc-modal-title">Публичная оферта</h2>
+                <button class="doc-modal-close" onclick="closeDocModal('oferta')" aria-label="Закрыть">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+            </div>
+            <div class="doc-modal-body">
+                <h2>1. Общие положения</h2>
+                <p>Настоящая публичная оферта является официальным предложением ИП [Ваше ФИО] на оказание услуг по установке очистных станций ЛОС и сопутствующих инженерных систем.</p>
+                <h2>2. Стоимость и оплата</h2>
+                <p>Стоимость работ определяется согласно действующему прайс-листу. Предоплата 30%, остаток — после приёмки работ.</p>
+                <h2>3. Гарантии</h2>
+                <p>Гарантия на монтажные работы — 2 года. Гарантия на оборудование — согласно гарантии производителя.</p>
+            </div>
+            <div class="doc-modal-footer">
+                <button class="btn btn-primary" onclick="closeDocModal('oferta')">Понятно</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Legal Document Modal: Политика -->
+    <div class="doc-modal" id="docModal_privacy">
+        <div class="doc-modal-overlay"></div>
+        <div class="doc-modal-content">
+            <div class="doc-modal-header">
+                <h2 class="doc-modal-title">Политика конфиденциальности</h2>
+                <button class="doc-modal-close" onclick="closeDocModal('privacy')" aria-label="Закрыть">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+            </div>
+            <div class="doc-modal-body">
+                <h2>Обработка персональных данных</h2>
+                <p>Мы обрабатываем только те данные, которые вы предоставляете самостоятельно (имя, телефон). Данные не передаются третьим лицам.</p>
+                <p>Полная версия политики: <a href="privacy-policy.html" target="_blank">privacy-policy.html</a></p>
+            </div>
+            <div class="doc-modal-footer">
+                <button class="btn btn-primary" onclick="closeDocModal('privacy')">Понятно</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Buttons -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/79687971707" class="floating-btn floating-btn-wa" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <span class="floating-btn-label">WhatsApp</span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </a>
+        <a href="https://t.me/aquamsk" class="floating-btn floating-btn-tg" target="_blank" rel="noopener" aria-label="Telegram">
+            <span class="floating-btn-label">Telegram</span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+        </a>
+    </div>
+
+    <!-- Mobile CTA Bar -->
+    <div class="mobile-cta-bar">
+        <a href="tel:+79687971707" class="mobile-cta-phone">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72"/></svg>
+            Позвонить
+        </a>
+        <button class="mobile-cta-callback" onclick="openModal()">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Заказать звонок
+        </button>
+    </div>
+
     <script src="script.js"></script>
 </body>
 </html>
