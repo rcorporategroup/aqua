@@ -614,6 +614,131 @@
     }
 
     // ============================================
+    // Preloader
+    // ============================================
+    var preloader = document.getElementById('preloader');
+    if (preloader) {
+        var hidePreloader = function() {
+            preloader.classList.add('hidden');
+            setTimeout(function() {
+                preloader.style.display = 'none';
+            }, 700);
+        };
+
+        if (document.readyState === 'complete') {
+            setTimeout(hidePreloader, 600);
+        } else {
+            window.addEventListener('load', function() {
+                setTimeout(hidePreloader, 600);
+            });
+        }
+        // Failsafe: always hide after 3s
+        setTimeout(hidePreloader, 3000);
+    }
+
+    // ============================================
+    // Legal Document Modals
+    // ============================================
+    var docModals = {};
+
+    window.openDocModal = function(docType) {
+        var modal = document.getElementById('docModal_' + docType);
+        if (!modal) return;
+        modal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+        docModals[docType] = true;
+    };
+
+    window.closeDocModal = function(docType) {
+        var modal = document.getElementById('docModal_' + docType);
+        if (!modal) return;
+        modal.classList.remove('active');
+        // Only restore scroll if no other modals open
+        var anyOpen = Object.values(docModals).some(function(v) { return v; });
+        if (!anyOpen) document.body.style.overflow = '';
+        docModals[docType] = false;
+    };
+
+    // Close doc modals on overlay click
+    document.querySelectorAll('.doc-modal').forEach(function(modal) {
+        var overlay = modal.querySelector('.doc-modal-overlay');
+        if (overlay) {
+            overlay.addEventListener('click', function() {
+                var id = modal.id.replace('docModal_', '');
+                closeDocModal(id);
+            });
+        }
+    });
+
+    // Close all doc modals on Escape
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+            document.querySelectorAll('.doc-modal.active').forEach(function(modal) {
+                var id = modal.id.replace('docModal_', '');
+                closeDocModal(id);
+            });
+        }
+    });
+
+    // ============================================
+    // LOS (Local Treatment Stations) Selector
+    // ============================================
+    function initLosSelector() {
+        var filterBtns = document.querySelectorAll('.los-filter-btn');
+        var brandCards = document.querySelectorAll('.los-brand-card');
+        if (!filterBtns.length || !brandCards.length) return;
+
+        var selectedPeople = 'all';
+        var selectedSoil = 'all';
+
+        function updateLosResults() {
+            brandCards.forEach(function(card) {
+                var minPeople = parseInt(card.dataset.minPeople || 0);
+                var maxPeople = parseInt(card.dataset.maxPeople || 999);
+                var soils = (card.dataset.soils || 'all').split(',');
+
+                var peopleMatch = selectedPeople === 'all' || (function() {
+                    var n = parseInt(selectedPeople);
+                    return n >= minPeople && n <= maxPeople;
+                }());
+                var soilMatch = selectedSoil === 'all' || soils.indexOf(selectedSoil) !== -1 || soils.indexOf('all') !== -1;
+
+                if (peopleMatch && soilMatch) {
+                    card.classList.remove('los-brand-hidden');
+                } else {
+                    card.classList.add('los-brand-hidden');
+                }
+            });
+
+            // Check if all hidden
+            var visible = document.querySelectorAll('.los-brand-card:not(.los-brand-hidden)').length;
+            var noResults = document.getElementById('losNoResults');
+            if (noResults) {
+                noResults.style.display = visible === 0 ? 'block' : 'none';
+            }
+        }
+
+        filterBtns.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+                var filterType = this.dataset.filterType;
+                var value = this.dataset.value;
+
+                // Update active state within same group
+                document.querySelectorAll('.los-filter-btn[data-filter-type="' + filterType + '"]').forEach(function(b) {
+                    b.classList.remove('active');
+                });
+                this.classList.add('active');
+
+                if (filterType === 'people') selectedPeople = value;
+                if (filterType === 'soil') selectedSoil = value;
+
+                updateLosResults();
+            });
+        });
+    }
+    initLosSelector();
+
+    // ============================================
     // Console Message
     // ============================================
     console.log('%cAquaMSK', 'font-size: 24px; font-weight: bold; color: #2563eb;');
