@@ -1169,6 +1169,7 @@ section {
 }
 
 .contact-card-value {
+    display: block;
     font-size: 15px;
     font-weight: 600;
     color: var(--gray-800);
