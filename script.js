@@ -411,29 +411,6 @@
         observer.observe(el);
     });
 
-    // ============================================
-    // Scroll to Top Button
-    // ============================================
-    const scrollTopBtn = document.createElement('button');
-    scrollTopBtn.className = 'scroll-top';
-    scrollTopBtn.innerHTML = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>';
-    scrollTopBtn.setAttribute('aria-label', 'Наверх');
-    document.body.appendChild(scrollTopBtn);
-
-    window.addEventListener('scroll', function() {
-        if (window.pageYOffset > 500) {
-            scrollTopBtn.classList.add('visible');
-        } else {
-            scrollTopBtn.classList.remove('visible');
-        }
-    });
-
-    scrollTopBtn.addEventListener('click', function() {
-        window.scrollTo({
-            top: 0,
-            behavior: 'smooth'
-        });
-    });
 
     // ============================================
     // Counter Animation
@@ -653,10 +630,10 @@
         var modal = document.getElementById('docModal_' + docType);
         if (!modal) return;
         modal.classList.remove('active');
-        // Only restore scroll if no other modals open
+        docModals[docType] = false;
+        // Restore scroll only if no other modals are open
         var anyOpen = Object.values(docModals).some(function(v) { return v; });
         if (!anyOpen) document.body.style.overflow = '';
-        docModals[docType] = false;
     };
 
     // Close doc modals on overlay click
