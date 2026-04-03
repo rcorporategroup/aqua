@@ -338,8 +338,6 @@
             return;
         }
 
-        console.log('Form submitted:', data);
-
         // Send to Telegram via backend
         const submitBtn = form.querySelector('button[type="submit"]');
         if (submitBtn) {
