@@ -134,7 +134,7 @@
                                 <img src="img/vodosnab/2026-02-05 21.22.39.jpg" alt="Водоснабжение частного дома" loading="lazy">
                             </div>
                             <div class="service-media-item" data-type="video" data-src="img/vodosnab/IMG_0021.MOV">
-                                <video muted>
+                                <video muted preload="metadata">
                                     <source src="img/vodosnab/IMG_0021.MOV" type="video/quicktime">
                                 </video>
                                 <div class="play-icon">
@@ -144,7 +144,7 @@
                                 </div>
                             </div>
                             <div class="service-media-item" data-type="video" data-src="img/vodosnab/IMG_0022.MOV">
-                                <video muted>
+                                <video muted preload="metadata">
                                     <source src="img/vodosnab/IMG_0022.MOV" type="video/quicktime">
                                 </video>
                                 <div class="play-icon">
@@ -154,7 +154,7 @@
                                 </div>
                             </div>
                             <div class="service-media-item" data-type="video" data-src="img/vodosnab/IMG_1340.MP4">
-                                <video muted>
+                                <video muted preload="metadata">
                                     <source src="img/vodosnab/IMG_1340.MP4" type="video/mp4">
                                 </video>
                                 <div class="play-icon">
@@ -194,7 +194,7 @@
 
         <footer class="footer">
         <div class="container">
-            <div class="footer-grid">
+            <div class="footer-main">
                 <div class="footer-brand">
                     <a href="index.html" class="footer-logo">
                         <img src="aQUAMSC.png" alt="AquaMSK" class="logo-img">
@@ -336,6 +336,41 @@
         </button>
     </div>
 
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" onclick="closeLightbox()" aria-label="Закрыть">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="18" y1="6" x2="6" y2="18"/>
+                <line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+        </button>
+        <button class="lightbox-prev" onclick="prevImage()" aria-label="Предыдущее">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="15 18 9 12 15 6"/>
+            </svg>
+        </button>
+        <button class="lightbox-next" onclick="nextImage()" aria-label="Следующее">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="9 18 15 12 9 6"/>
+            </svg>
+        </button>
+        <img class="lightbox-image" id="lightboxImage" src="" alt="">
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+
+    <!-- Video Modal -->
+    <div class="video-modal" id="videoModal">
+        <div class="video-modal-content">
+            <button class="video-modal-close" aria-label="Закрыть">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"/>
+                    <line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+            </button>
+            <video id="videoPlayer" controls playsinline></video>
+        </div>
+    </div>
     <script src="script.js"></script>
 </body>
 </html>

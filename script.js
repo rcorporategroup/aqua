@@ -338,18 +338,43 @@
             return;
         }
 
-        console.log('Form submitted:', data);
-
-        // Show success message
-        showNotification('Спасибо! Мы свяжемся с вами в ближайшее время.');
-
-        // Reset form
-        form.reset();
-
-        // Close modal if it was a modal form
-        if (form.closest('.modal')) {
-            setTimeout(closeModal, 500);
+        // Send to Telegram via backend
+        const submitBtn = form.querySelector('button[type="submit"]');
+        if (submitBtn) {
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Отправляем...';
         }
+
+        fetch('/api/contact', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+                name: data.name || '',
+                phone: data.phone || '',
+                message: data.message || data.service || ''
+            })
+        })
+        .then(function(res) { return res.json(); })
+        .then(function(result) {
+            if (result.ok) {
+                showNotification('Спасибо! Мы свяжемся с вами в ближайшее время.');
+                form.reset();
+                if (form.closest('.modal')) {
+                    setTimeout(closeModal, 500);
+                }
+            } else {
+                showNotification('Ошибка отправки. Позвоните нам: +7 (968) 797-17-07', 'error');
+            }
+        })
+        .catch(function() {
+            showNotification('Ошибка отправки. Позвоните нам: +7 (968) 797-17-07', 'error');
+        })
+        .finally(function() {
+            if (submitBtn) {
+                submitBtn.disabled = false;
+                submitBtn.textContent = submitBtn.dataset.originalText || 'Отправить';
+            }
+        });
     }
 
     // Attach to all forms
